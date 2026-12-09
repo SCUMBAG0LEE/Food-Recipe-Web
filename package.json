@@ -7,19 +7,19 @@
     "name": ""
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "nodemon": "^3.1.0"
   },
   "eslintConfig": {},
   "dependencies": {
-    "body-parser": "^1.20.2",
+    "body-parser": "^1.20.9",
     "crypto": "^1.0.1",
     "ejs": "^3.1.9",
-    "express": "^4.19.2",
-    "express-session": "^1.18.0",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.2.4",
-    "multer": "^1.4.5-lts.1",
+    "mongoose": "^8.24.10",
+    "multer": "^2.5.0",
     "path": "^0.12.7"
   }
 }
